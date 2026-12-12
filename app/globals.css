@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme inline {
+  --color-ivory: #F9F4E8;
+  --color-beige: #F1E8D7;
+  --color-royal-gold: #B77A20;
+  --color-light-gold: #D9A441;
+  --color-dark-brown: #613D20;
+  --color-deep-brown: #3E2B1D;
+  --font-hindi: var(--font-noto-devanagari), "Noto Sans Devanagari", sans-serif;
+  --font-english: var(--font-poppins), "Poppins", sans-serif;
+  --font-serif: var(--font-playfair), "Playfair Display", Georgia, serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #F9F4E8;
+    color: #3E2B1D;
+  }
+
+  body {
+    background-color: #F9F4E8;
+    color: #3E2B1D;
+    font-family: var(--font-noto-devanagari), var(--font-poppins), sans-serif;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :focus-visible {
+    outline: 2px solid #B77A20;
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle traditional Indian lattice background accent */
+.bg-ashram-motif {
+  background-image: radial-gradient(rgba(183, 122, 32, 0.1) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

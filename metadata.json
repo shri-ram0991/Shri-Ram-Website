@@ -1,0 +1,8 @@
+{
+  "name": "Shri Ram Vridh Ashray Dham Vridh Ashram",
+  "description": "Official website of Shri Ram Vridh Ashray Dham Vridh Ashram (श्री राम वृद्ध आश्रय धाम, वृद्धाश्रम), a senior citizen care home in Haldwani, Nainital, Uttarakhand dedicated to shelter, food, healthcare, and dignity for elderly people in need.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
